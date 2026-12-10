@@ -1,0 +1,11 @@
+Date,Product,Category,Quantity,Price,City
+2026-01-05,Laptop,Electronics,2,45000,Coimbatore
+2026-01-10,Mouse,Accessories,10,500,Chennai
+2026-01-15,Keyboard,Accessories,5,1200,Coimbatore
+2026-02-05,Laptop,Electronics,3,45000,Chennai
+2026-02-12,Mobile,Electronics,4,15000,Coimbatore
+2026-02-20,Mouse,Accessories,15,500,Madurai
+2026-03-02,Keyboard,Accessories,8,1200,Chennai
+2026-03-10,Mobile,Electronics,6,15000,Madurai
+2026-03-18,Laptop,Electronics,1,45000,Coimbatore
+2026-03-25,Mouse,Accessories,20,500,Chennai
